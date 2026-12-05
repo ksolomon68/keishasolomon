@@ -1,7 +1,7 @@
 import type { PlanInquiry } from "./store/types";
 import { inquiryPlanOptions, teamSizeOptions } from "../data/plans";
 
-export const INQUIRY_NOTIFICATION_EMAIL = "ks@evobrand.net";
+export const INQUIRY_NOTIFICATION_EMAIL = "info@evobrand.net";
 
 export function inquiryNotification(inquiry: PlanInquiry, siteUrl: string) {
   const plan = inquiryPlanOptions.find((option) => option.value === inquiry.plan)?.label ?? inquiry.plan;

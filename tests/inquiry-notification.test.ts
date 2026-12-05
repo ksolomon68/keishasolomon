@@ -9,7 +9,7 @@ const inquiry: PlanInquiry = { id: "fictional-reference", plan: "teams", name: "
 
 test("notification targets the requested mailbox and lets the instructor reply to the prospective customer", () => {
   const message = inquiryNotification(inquiry, "https://evobrandai.com/");
-  assert.equal(message.to, "ks@evobrand.net");
+  assert.equal(message.to, "info@evobrand.net");
   assert.equal(message.replyTo, inquiry.email);
   assert.ok(message.text.includes(inquiry.organization));
   assert.ok(message.text.includes(inquiry.message));
@@ -40,7 +40,7 @@ test("sender uses configured SMTP with bounded waits and returns safe delivery-f
       } };
     }) as unknown as typeof nodemailer.createTransport;
     assert.deepEqual(await sendInquiryNotification(inquiry), { sent: true });
-    assert.equal(delivered?.to, "ks@evobrand.net");
+    assert.equal(delivered?.to, "info@evobrand.net");
     assert.equal(delivered?.from, "Sandbox <app@example.invalid>");
     assert.equal(delivered?.replyTo, inquiry.email);
     fail = true;

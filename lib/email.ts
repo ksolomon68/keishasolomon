@@ -13,7 +13,7 @@ interface SendWelcomeEmailOptions {
 
 function getTransporter(timeouts?: { connectionTimeout: number; greetingTimeout: number; socketTimeout: number }) {
   const host = process.env.SMTP_HOST;
-  const user = process.env.SMTP_USER || "info@evobrandai.com";
+  const user = process.env.SMTP_USER || "info@evobrand.net";
   const pass = process.env.SMTP_PASS;
   const port = Number(process.env.SMTP_PORT || 465);
   const secure = process.env.SMTP_SECURE !== "false" && port === 465;
@@ -44,7 +44,7 @@ export async function sendInquiryNotification(inquiry: PlanInquiry): Promise<{ s
     if (!transporter) return { sent: false, error: "SMTP not configured" };
     await transporter.sendMail({
       ...inquiryNotification(inquiry, site.url),
-      from: process.env.SMTP_FROM || `"EVOBRAND AI" <${process.env.SMTP_USER || "info@evobrandai.com"}>`,
+      from: process.env.SMTP_FROM || `"EVOBRAND AI" <${process.env.SMTP_USER || "info@evobrand.net"}>`,
     });
     return { sent: true };
   } catch (error) {
@@ -63,7 +63,7 @@ export async function sendWelcomeEmail({
   const transporter = getTransporter();
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || site.url;
   const loginUrl = `${siteUrl}/login`;
-  const fromEmail = process.env.SMTP_FROM || `"EVOBRAND AI" <${process.env.SMTP_USER || "info@evobrandai.com"}>`;
+  const fromEmail = process.env.SMTP_FROM || `"EVOBRAND AI" <${process.env.SMTP_USER || "info@evobrand.net"}>`;
 
   if (!transporter) {
     console.warn("[Email] SMTP configuration missing (SMTP_HOST / SMTP_PASS). Skipping email dispatch.");
@@ -173,7 +173,7 @@ export async function sendPasswordResetEmail({
 }): Promise<{ sent: boolean; error?: string }> {
   const transporter = getTransporter();
   if (!transporter) return { sent: false, error: "SMTP not configured" };
-  const fromEmail = process.env.SMTP_FROM || `"EVOBRAND AI" <${process.env.SMTP_USER || "info@evobrandai.com"}>`;
+  const fromEmail = process.env.SMTP_FROM || `"EVOBRAND AI" <${process.env.SMTP_USER || "info@evobrand.net"}>`;
   const text = `
 Hello ${name},
 

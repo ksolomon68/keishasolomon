@@ -1,3 +1,7 @@
-# Keep shell scripts and deploy config LF even when checked out on Windows (CRLF breaks bash on the server).
+# Keep shell scripts, deploy config, and checksummed resource-library files LF even on Windows.
 *.sh text eol=lf
 .cpanel.yml text eol=lf
+resource-library/**/*.txt text eol=lf
+resource-library/**/*.csv text eol=lf
+resource-library/**/*.md text eol=lf
+resource-library/*.json text eol=lf

@@ -18,7 +18,7 @@
     "title": "Session 1: Readiness audit and personal AI assistant \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-1/Session-01-Prompt-and-Template.txt",
-    "sha256": "717f44479dfdfe5148650202caca3d94cd56d3344aecae16378b0b3239011268"
+    "sha256": "d20b5f81971ea6a64984a484060325f499ff76e0917c352d84e5edd944902ded"
   },
   {
     "sessionId": "s2",
@@ -39,7 +39,7 @@
     "title": "Session 2: Safe Harbor policy sprint \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-2/Session-02-Prompt-and-Template.txt",
-    "sha256": "22df09078dd67e382caacbea53f022cb40c83aded94ebdd8ed3bfddad9e0ed50"
+    "sha256": "e95759c52e1695e1c8fe430025ea4847858e3f510562c2e340d6220b64b4c6df"
   },
   {
     "sessionId": "s3",
@@ -60,7 +60,7 @@
     "title": "Session 3: Executive triage and time evidence \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-3/Session-03-Prompt-and-Template.txt",
-    "sha256": "b58c5d7d6316a06231d761bf9452c5c0610b29757fd51215550a753b9d51e3f4"
+    "sha256": "d500663a7085f2bd3be4f5313cce1e0d061b5c91570ca45aa381e6fc810a4171"
   },
   {
     "sessionId": "s4",
@@ -81,7 +81,7 @@
     "title": "Session 4: Automation pipeline and recovery plan \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-4/Session-04-Prompt-and-Template.txt",
-    "sha256": "323c2db234a9a11de91f7eace9dd0e2cd58a5c7c5096e3ef78784f7191e8f888"
+    "sha256": "954d82cf35ddbc9b539b23b65597a669de5d606ef873a98dce2a5a96dc05ab8b"
   },
   {
     "sessionId": "s5",
@@ -102,7 +102,7 @@
     "title": "Session 5: Brand voice and 30-day content plan \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-5/Session-05-Prompt-and-Template.txt",
-    "sha256": "97cf0b14ecb0ac6bd31562de613a3738bbff327a3c09f8219b6287393f17d4c2"
+    "sha256": "211d2206a0a989aee2fa000e60471c4b5aec006bde3d6e968fffa2c5e827dfe4"
   },
   {
     "sessionId": "s6",
@@ -123,7 +123,7 @@
     "title": "Session 6: Prototype brief and usability test \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-6/Session-06-Prompt-and-Template.txt",
-    "sha256": "0f3143350dd337faf3084b0e1f820921a794aff6f0532840af526ca17ca46630"
+    "sha256": "c93445ba12c27cfb10eaf6b42bdb64863755d92cb084b203cfde4ffd4cbc632d"
   },
   {
     "sessionId": "s7",
@@ -144,7 +144,7 @@
     "title": "Session 7: Capstone evidence and adoption package \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-7/Session-07-Prompt-and-Template.txt",
-    "sha256": "671cfa0f3a21efe18341f8340bfc58f7d24b1170ba2abb54ac196ea3f06e9dae"
+    "sha256": "fa1e37278ee5a4fb5631e28b6103767187e8ba664f1abd2aa0d43ebb661df8d9"
   },
   {
     "sessionId": "s8",
@@ -165,27 +165,27 @@
     "title": "Session 8: Five-minute showcase and next-step guide \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-8/Session-08-Prompt-and-Template.txt",
-    "sha256": "ef877fee34249391746b003c5bd35769f6838e5d266fcc552a28558e6246b423"
+    "sha256": "2241e4005ab22c364c149fe77f79050ac085238f15f5742682f477983230ce55"
   },
   {
     "sessionId": "s3",
     "title": "Timing and quality evidence log",
     "kind": "template",
     "file": "session-3/Timing-and-Quality-Log.csv",
-    "sha256": "330c12a74a9286d24fbd5220c54c1fc35b17ba60c8d851f2779701bc5af80a40"
+    "sha256": "8ad6db754d18f791c47d78942e81c1c986d2cc4013074b068191d3110b60be85"
   },
   {
     "sessionId": "s5",
     "title": "30-day editorial calendar",
     "kind": "template",
     "file": "session-5/30-Day-Editorial-Calendar.csv",
-    "sha256": "7a6499ad772657233ee82f8fd5d955f90c0bae41c7f4fa05d92c49b60430411a"
+    "sha256": "b7ef9c41e1b5e716bad731326cc369a98c8e84dbfb68af168f07416b83188f40"
   },
   {
     "sessionId": "s7",
     "title": "30/60/90-day adoption plan",
     "kind": "template",
     "file": "session-7/30-60-90-Day-Adoption-Plan.csv",
-    "sha256": "504937325cb80f817f1cf6d5f9b267b37b0cf74a43d056d554ee732df601b6a9"
+    "sha256": "946c56603f7bf533b8ed9f4f2d1012cb32d11aba9af6961c4339b55c47e3e318"
   }
 ]
