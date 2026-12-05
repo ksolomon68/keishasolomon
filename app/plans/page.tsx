@@ -8,7 +8,7 @@ import { inquiryPlanOptions, planComparison, planFaqs, plans, type InquiryPlan }
 export const metadata: Metadata = {
   title: "Plans: Starter, Teams and Leadership Programs",
   description:
-    "Learn when and how to use AI. Start free on your own, train your team, or bring the AI Executive Sandbox to your leadership program.",
+    "Learn when and how to use AI. Start free on your own, train your team, or bring EVOBRAND AI to your leadership program.",
 };
 
 const cell = (value: boolean | string) =>
@@ -33,7 +33,7 @@ export default async function PlansPage({ searchParams }: { searchParams: Promis
             Get comfortable with AI. Learn when to use it, and when not to.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-on-navy">
-            Start on your own for free, train your whole team together, or bring the full in-person Sandbox to your
+            Start on your own for free, train your whole team together, or bring the full in-person EVOBRAND AI cohort to your
             leadership program. No coding, no jargon, and no customer data in public tools.
           </p>
         </div>

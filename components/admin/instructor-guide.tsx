@@ -747,7 +747,7 @@ function GuideStyles() {
       @page {
         size: 8.5in 11in;
         margin: 0.6in 0.65in 0.75in;
-        @bottom-left { content: "${"The AI Executive Sandbox · Instructor guide"}"; font: 8pt sans-serif; color: #46566e; }
+        @bottom-left { content: "${"EVOBRAND AI · Instructor guide"}"; font: 8pt sans-serif; color: #46566e; }
         @bottom-right { content: counter(page); font: 8pt sans-serif; color: #46566e; }
       }
       @page :first { @bottom-left { content: none; } @bottom-right { content: none; } }

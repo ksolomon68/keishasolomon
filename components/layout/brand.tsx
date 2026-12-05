@@ -1,24 +1,18 @@
 import Link from "next/link";
 import Image from "next/image";
 
-/** Official site logo: EVOBRAND sphere + program name. */
+/** Official site logo: EVOBRAND AI wordmark + sphere. */
 export function Brand({ className = "" }: { className?: string }) {
   return (
-    <Link href="/" className={`group inline-flex items-center gap-2.5 ${className}`} aria-label="The AI Executive Sandbox, home">
+    <Link href="/" className={`group inline-flex items-center ${className}`} aria-label="EVOBRAND AI, home">
       <Image
-        src="/favicon-source.png"
-        alt=""
-        width={36}
-        height={36}
-        className="size-9 shrink-0 object-contain"
+        src="/evobrand-ai-logo.png"
+        alt="EVOBRAND AI"
+        width={949}
+        height={164}
+        className="h-7 w-auto shrink-0 object-contain transition-opacity group-hover:opacity-90 sm:h-8"
         priority
       />
-      <span className="font-display text-lg leading-none tracking-tight">
-        <span className="block text-[0.6875rem] font-sans font-medium uppercase tracking-[0.18em] text-on-navy">
-          The
-        </span>
-        AI Executive Sandbox
-      </span>
     </Link>
   );
 }

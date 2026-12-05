@@ -4,168 +4,168 @@
     "title": "Session 1: Readiness audit and personal AI assistant \u2014 workbook",
     "kind": "guide",
     "file": "session-1/Session-01-Participant-Workbook.pdf",
-    "sha256": "574c8b6c867fb9f4eecac2d23d763c8a42bfb9938fbd0d5eee07374f808e67ab"
+    "sha256": "e1a78bf16f39b1cd5d23fbe3cfe986033f3d165ee9060062606bbe17c4ad11e1"
   },
   {
     "sessionId": "s1",
     "title": "Session 1: Readiness audit and personal AI assistant \u2014 workbook (editable Word)",
     "kind": "template",
     "file": "session-1/Session-01-Participant-Workbook.docx",
-    "sha256": "a8176842b7b5e1ba3686962b1e2ad9bdc30bbd7d67f5dd22ea7eae63856b5933"
+    "sha256": "d2a3499f5d7fa946a34e835482c5802643e2e1a0eaf18fdc0baea9e69384d61c"
   },
   {
     "sessionId": "s1",
     "title": "Session 1: Readiness audit and personal AI assistant \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-1/Session-01-Prompt-and-Template.txt",
-    "sha256": "f2337142f694dccf55c20896c0b799a2f57641e1270685ee29ead986c349cc23"
+    "sha256": "717f44479dfdfe5148650202caca3d94cd56d3344aecae16378b0b3239011268"
   },
   {
     "sessionId": "s2",
     "title": "Session 2: Safe Harbor policy sprint \u2014 workbook",
     "kind": "guide",
     "file": "session-2/Session-02-Participant-Workbook.pdf",
-    "sha256": "878d71bb346ef56b52041efac9fbb9a7af82ffd1e4d039d270e8fcb8cc03c92f"
+    "sha256": "985c796f35cbf4c5ebbef7a4d85829ba2268b56baa0afec3173bd7c11db67927"
   },
   {
     "sessionId": "s2",
     "title": "Session 2: Safe Harbor policy sprint \u2014 workbook (editable Word)",
     "kind": "template",
     "file": "session-2/Session-02-Participant-Workbook.docx",
-    "sha256": "ef88591bb84e2b60829aee54294e3af4c8b26868aa8dea1beb9c395d4df57e82"
+    "sha256": "3265b1e1d7903c5b398dab2fc188f4b7d613dc88a1950779bc68a5bf454e1b30"
   },
   {
     "sessionId": "s2",
     "title": "Session 2: Safe Harbor policy sprint \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-2/Session-02-Prompt-and-Template.txt",
-    "sha256": "f398f25010f96cb9688d9e879ff8126234afea509cada8758bba5176a29c7e8c"
+    "sha256": "22df09078dd67e382caacbea53f022cb40c83aded94ebdd8ed3bfddad9e0ed50"
   },
   {
     "sessionId": "s3",
     "title": "Session 3: Executive triage and time evidence \u2014 workbook",
     "kind": "guide",
     "file": "session-3/Session-03-Participant-Workbook.pdf",
-    "sha256": "8f2c6967afaf4400237e542da5d4b5a8cfa9d801bc3db2c7a3cb54e764d9bde8"
+    "sha256": "1bb08b039ce5ffb82c0e7ae15506c869e1e4e5706ed18f0d17c70e4cc66fd6fb"
   },
   {
     "sessionId": "s3",
     "title": "Session 3: Executive triage and time evidence \u2014 workbook (editable Word)",
     "kind": "template",
     "file": "session-3/Session-03-Participant-Workbook.docx",
-    "sha256": "00c3eb433da03b03feeab210a11e60b99ac39d333bb56a33fa4676fbb166c94a"
+    "sha256": "a57e6caf19401f99f8b8cbd8d5a94562d3a7716e3ae92aeeef63666ba52626be"
   },
   {
     "sessionId": "s3",
     "title": "Session 3: Executive triage and time evidence \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-3/Session-03-Prompt-and-Template.txt",
-    "sha256": "7e7951d09930f875b1ad3bcc7b6210f9bbb6a8901768564e3c9fb30e8c325c3f"
+    "sha256": "b58c5d7d6316a06231d761bf9452c5c0610b29757fd51215550a753b9d51e3f4"
   },
   {
     "sessionId": "s4",
     "title": "Session 4: Automation pipeline and recovery plan \u2014 workbook",
     "kind": "guide",
     "file": "session-4/Session-04-Participant-Workbook.pdf",
-    "sha256": "f281792410adb5a1b39f324a73dccc04955db7fa6e955fa05ba8efa7ade6ab2f"
+    "sha256": "4a5d9916eb13683e31564f413f588abb5a2a4003a7a6abc3128a0ae104e8d29b"
   },
   {
     "sessionId": "s4",
     "title": "Session 4: Automation pipeline and recovery plan \u2014 workbook (editable Word)",
     "kind": "template",
     "file": "session-4/Session-04-Participant-Workbook.docx",
-    "sha256": "595e9a839fc62b131eb4819bb97ce5f94b3687a5a1d8083f9500338f080e18dd"
+    "sha256": "a77a85a5bf4600aad31efad9be7b482d084b0cd3d68cb2adb64c1301c12cc490"
   },
   {
     "sessionId": "s4",
     "title": "Session 4: Automation pipeline and recovery plan \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-4/Session-04-Prompt-and-Template.txt",
-    "sha256": "ef6c2d8b947611524475bc97561363420e53ecc1c1b29fc5f40f0d7d4d95cf95"
+    "sha256": "323c2db234a9a11de91f7eace9dd0e2cd58a5c7c5096e3ef78784f7191e8f888"
   },
   {
     "sessionId": "s5",
     "title": "Session 5: Brand voice and 30-day content plan \u2014 workbook",
     "kind": "guide",
     "file": "session-5/Session-05-Participant-Workbook.pdf",
-    "sha256": "abf4324aaa2a4fdbe1daa3222724291a17d3fa5e514ad05b306b1e82b7f976b2"
+    "sha256": "b99ca99e9e315c45474581fd4d39a814782f3a0137e4f1e65b01a40150a3a520"
   },
   {
     "sessionId": "s5",
     "title": "Session 5: Brand voice and 30-day content plan \u2014 workbook (editable Word)",
     "kind": "template",
     "file": "session-5/Session-05-Participant-Workbook.docx",
-    "sha256": "833912a17f9ea50215739a925b0d9e5928cf661d29632b468ac05570c29cef94"
+    "sha256": "dc1780f9111bbd00b0aead6409b62f8aae447cf70e4ec3b8c53f7718a0e2e4bf"
   },
   {
     "sessionId": "s5",
     "title": "Session 5: Brand voice and 30-day content plan \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-5/Session-05-Prompt-and-Template.txt",
-    "sha256": "3cfb5387b507f233a2885cba576a0d32615c1c5cb97b63d2a251d32bb8508f71"
+    "sha256": "97cf0b14ecb0ac6bd31562de613a3738bbff327a3c09f8219b6287393f17d4c2"
   },
   {
     "sessionId": "s6",
     "title": "Session 6: Prototype brief and usability test \u2014 workbook",
     "kind": "guide",
     "file": "session-6/Session-06-Participant-Workbook.pdf",
-    "sha256": "16ee583aa07cbe4266843dbff88e033bab4a2e560c174bccae50775b8bd1ba5f"
+    "sha256": "25a8a2e7d705c12d57f5a7978183dc676ffdb30a20bca2957997e369d8c062e9"
   },
   {
     "sessionId": "s6",
     "title": "Session 6: Prototype brief and usability test \u2014 workbook (editable Word)",
     "kind": "template",
     "file": "session-6/Session-06-Participant-Workbook.docx",
-    "sha256": "6892265630fd0fd55b938ba9a125eb66c40fb224197ffacde0079dfe6e6a6c79"
+    "sha256": "7ff7d10502dc19a235c7c0ecb845f077e172047f750f7a694e4bd97ef842f19b"
   },
   {
     "sessionId": "s6",
     "title": "Session 6: Prototype brief and usability test \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-6/Session-06-Prompt-and-Template.txt",
-    "sha256": "917798831a490d14198d59fe01af383fdd1cea3c3ee725c30c442aad750a2f94"
+    "sha256": "0f3143350dd337faf3084b0e1f820921a794aff6f0532840af526ca17ca46630"
   },
   {
     "sessionId": "s7",
     "title": "Session 7: Capstone evidence and adoption package \u2014 workbook",
     "kind": "guide",
     "file": "session-7/Session-07-Participant-Workbook.pdf",
-    "sha256": "234a9cf877721968d4c39a5333d21104ae1a848453fc4d0a56b4ee5a232fd480"
+    "sha256": "0086b8f4819c16f382805a619c789fc5807740c04213fe8b1dc0d477799fff46"
   },
   {
     "sessionId": "s7",
     "title": "Session 7: Capstone evidence and adoption package \u2014 workbook (editable Word)",
     "kind": "template",
     "file": "session-7/Session-07-Participant-Workbook.docx",
-    "sha256": "e5598ee1411d3c144c9f884287c77fe0d0bc4b9e44bebb287a3569decc87a97c"
+    "sha256": "345c4f3f59476e8488ce7f204151204f89a1d81b9754a4787a8f971355f156b2"
   },
   {
     "sessionId": "s7",
     "title": "Session 7: Capstone evidence and adoption package \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-7/Session-07-Prompt-and-Template.txt",
-    "sha256": "4128cc67bb91f16073a681442e4b2695269ae1f68af692476f1c1a91a2827375"
+    "sha256": "671cfa0f3a21efe18341f8340bfc58f7d24b1170ba2abb54ac196ea3f06e9dae"
   },
   {
     "sessionId": "s8",
     "title": "Session 8: Five-minute showcase and next-step guide \u2014 workbook",
     "kind": "guide",
     "file": "session-8/Session-08-Participant-Workbook.pdf",
-    "sha256": "51a60f2b40930f31e3b81059e718e2e340a34c31c16699b1c17349bfc985ebf2"
+    "sha256": "4479c2ddf9d81327e00fec222ca354468ce9fb0f5a08be07cd70af4d1987e3c9"
   },
   {
     "sessionId": "s8",
     "title": "Session 8: Five-minute showcase and next-step guide \u2014 workbook (editable Word)",
     "kind": "template",
     "file": "session-8/Session-08-Participant-Workbook.docx",
-    "sha256": "242c5081aa20ee4bb5b8123bb7772536fa90b12d18fd25207b6a2f498e07698e"
+    "sha256": "5950f9ac69669d4f82f729ca1b23a5eb2b31b1d54b2d2944b8594026e4711fba"
   },
   {
     "sessionId": "s8",
     "title": "Session 8: Five-minute showcase and next-step guide \u2014 prompt and template",
     "kind": "prompt_sheet",
     "file": "session-8/Session-08-Prompt-and-Template.txt",
-    "sha256": "adde9bc8873c831ff773b43cb262e69b130d0f47d236b1e5a4a52c3566ab1305"
+    "sha256": "ef877fee34249391746b003c5bd35769f6838e5d266fcc552a28558e6246b423"
   },
   {
     "sessionId": "s3",

@@ -28,11 +28,11 @@ import {
 
 const idSchema = z.uuid();
 
-/** Unambiguous characters only (no 0/O, 1/I/L), grouped so it reads well in an email: SANDBOX-K7QX-M3TP. */
+/** Unambiguous characters only (no 0/O, 1/I/L), grouped so it reads well in an email: EVOBRAND-K7QX-M3TP. */
 const CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
 function generateAccessCode(): string {
   const chars = Array.from(randomBytes(8), (b) => CODE_ALPHABET[b % CODE_ALPHABET.length]).join("");
-  return `SANDBOX-${chars.slice(0, 4)}-${chars.slice(4)}`;
+  return `EVOBRAND-${chars.slice(0, 4)}-${chars.slice(4)}`;
 }
 
 const CODE_TAKEN: FormState["errors"] = { accessCode: ["Another cohort already uses that access code."] };

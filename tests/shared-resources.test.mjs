@@ -24,7 +24,7 @@ function database({ admin = true, failAt = -1 } = {}) {
       if (sql.startsWith("SELECT id, file_id FROM resources")) return [state.resources.has(values[0]) ? [{ id: values[0], file_id: state.resources.get(values[0]).fileId }] : []];
       if (sql.startsWith("SELECT stored_name")) return [state.files.has(values[0]) ? [state.files.get(values[0])] : []];
       if (sql.startsWith("INSERT INTO files")) { state.files.set(values[0], { stored_name: values[3], size: values[5] }); return [{}]; }
-      if (sql.startsWith("UPDATE files SET stored_name")) { state.files.get(values[1]).stored_name = values[0]; return [{}]; }
+      if (sql.startsWith("UPDATE files SET stored_name")) { const f = state.files.get(values[2]); f.stored_name = values[0]; f.size = values[1]; return [{}]; }
       if (sql.startsWith("INSERT INTO resources")) {
         assert.match(sql, /VALUES \(\?, NULL, \?, \?, \?, NULL, \?, \?\)/, "every item is shared, with no external link");
         if (state.resources.size === failAt) throw Object.assign(new Error("synthetic database failure"), { code: "TEST_FAILURE" });

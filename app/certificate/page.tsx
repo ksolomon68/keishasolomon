@@ -11,9 +11,9 @@ import { Lock, ArrowLeft, Award, CheckCircle2 } from "lucide-react";
 import { buttonStyles } from "@/components/ui/button";
 
 export const metadata: Metadata = {
-  title: "Certificate of Completion – The AI Executive Sandbox",
+  title: "Certificate of Completion – EVOBRAND AI",
   description:
-    "Certificate of Completion for the AI Executive Sandbox program, issued by EVOBRAND Concepts.",
+    "Certificate of Completion for the EVOBRAND AI program, issued by EVOBRAND Concepts.",
 };
 
 export default async function CertificatePage() {

@@ -1,6 +1,6 @@
 # Participant resources — all eight sessions
 
-Ready-to-upload materials for The AI Executive Sandbox, aligned with the current session curriculum and learning-guide criteria. No fixed start dates. These are participant materials; the existing instructor run sheet in session-materials/session-1 remains separate and unchanged.
+Ready-to-upload materials for EVOBRAND AI, aligned with the current session curriculum and learning-guide criteria. No fixed start dates. These are participant materials; the existing instructor run sheet in session-materials/session-1 remains separate and unchanged.
 
 ## Contents
 

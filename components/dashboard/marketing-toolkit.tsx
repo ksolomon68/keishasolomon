@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Check, Copy } from "lucide-react";
 
 const templates = [
-  { id: "launch", label: "Launch announcement", channel: "LinkedIn", copy: "I’m putting a new AI-assisted workflow into practice through the AI Executive Sandbox. The goal is simple: spend less time on repetitive work and more time making better decisions. I’ll share what works, what changes, and what I learn along the way." },
+  { id: "launch", label: "Launch announcement", channel: "LinkedIn", copy: "I’m putting a new AI-assisted workflow into practice through EVOBRAND AI. The goal is simple: spend less time on repetitive work and more time making better decisions. I’ll share what works, what changes, and what I learn along the way." },
   { id: "lesson", label: "Learning reflection", channel: "LinkedIn / email", copy: "This week’s lesson: AI gets more useful when the brief gets more specific. Naming the audience, desired outcome, constraints, and definition of done changed the quality of the result—and made review much faster." },
   { id: "case", label: "Mini case study", channel: "Website / newsletter", copy: "The problem: [repetitive task]. The old process took [time]. I redesigned the workflow using [tool or method], added a human review step, and reduced the work to [new time]. The biggest lesson was [insight]." },
   { id: "invite", label: "Conversation starter", channel: "Social", copy: "What is one task in your workweek that feels too repetitive, too manual, or too easy to postpone? I’m exploring practical ways to redesign those moments with AI—without giving up judgment, privacy, or the human touch." },

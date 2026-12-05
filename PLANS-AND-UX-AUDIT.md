@@ -20,7 +20,7 @@ Reviewed October 20, 2026, on the local fixture site (`.data/cohort-browser-test
   4. Two practice decisions, a personal task list, and an upgrade panel with an **access-code box**. Entering a code moves the account into that cohort and keeps its task list.
 - **Guards**: the server refuses cohort features for Starter accounts (submissions, tool drafts, help requests, coaching, capstone, certificate), not only the page.
 - **Instructor view**: a new *Team & program requests* section on `/admin` with New / Contacted / Closed status and a count of Starter members. User Accounts can filter by and assign "Starter plan (no cohort)".
-- **Site-wide**: the nav has *Plans* and *Start free*. The hero, the closing CTA and the footer now lead to Start free, Plans or the access-code route. Ask Sandbox answers questions about plans, pricing and when to use AI. The AI Fit Check is also in the cohort dashboard's toolkit.
+- **Site-wide**: the nav has *Plans* and *Start free*. The hero, the closing CTA and the footer now lead to Start free, Plans or the access-code route. Ask EVOBRAND AI answers questions about plans, pricing and when to use AI. The AI Fit Check is also in the cohort dashboard's toolkit.
 
 ### Dashboard fixes
 

@@ -5,6 +5,7 @@ import { sessions } from "../data/cohortData";
 
 test("routes common platform questions to relevant guidance", () => {
   for (const [question, topic] of [
+    ["What is EVOBRAND AI?", "overview"],
     ["How do I register?", "register"],
     ["What should I bring?", "onboarding"],
     ["How do I submit work?", "deliverables"],

@@ -1,4 +1,4 @@
--- The AI Executive Sandbox: MySQL 5.7+/8.x and MariaDB 10.3+ compatible.
+-- EVOBRAND AI: MySQL 5.7+/8.x and MariaDB 10.3+ compatible.
 -- Apply with: npm run db:migrate   (idempotent; safe to re-run)
 
 -- One row per run of the programme. The curriculum is shared; each cohort owns its roster, access

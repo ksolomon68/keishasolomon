@@ -1,5 +1,5 @@
 /**
- * The three ways to learn with the Sandbox. Prices are deliberately not published here: paid plans are
+ * The three ways to learn with EVOBRAND AI. Prices are deliberately not published here: paid plans are
  * quoted per organization, so the paid tiers lead to an inquiry instead of a checkout.
  */
 
@@ -61,7 +61,7 @@ export const plans: Plan[] = [
     audience: "For leadership programs and workshops",
     price: "Custom",
     priceNote: "Cohorts, retreats and one-day workshops",
-    summary: "The full AI Executive Sandbox adapted for leadership groups: in-person sessions, practical projects and one private coaching session per participant.",
+    summary: "The full EVOBRAND AI cohort adapted for leadership groups: in-person sessions, practical projects and one private coaching session per participant.",
     features: [
       "Everything in Teams",
       "Eight 90-minute in-person sessions, weekly or monthly",
@@ -70,7 +70,7 @@ export const plans: Plan[] = [
       "Certificate of Completion after completing the program",
       "Single-day workshop formats available",
     ],
-    cta: { label: "Bring the Sandbox to my program", href: "/plans?plan=programs#inquiry" },
+    cta: { label: "Bring EVOBRAND AI to my program", href: "/plans?plan=programs#inquiry" },
   },
 ];
 

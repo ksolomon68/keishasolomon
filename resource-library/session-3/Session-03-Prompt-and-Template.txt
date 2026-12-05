@@ -1,5 +1,5 @@
 Session 3: Executive triage and time evidence
-THE AI EXECUTIVE SANDBOX — EVOBRAND Concepts
+EVOBRAND AI — EVOBRAND Concepts
 
 PURPOSE
 Build a repeatable triage workspace that turns fictional requests into a checked action list. Measure the complete task, including review.

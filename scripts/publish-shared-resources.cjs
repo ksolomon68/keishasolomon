@@ -74,10 +74,10 @@ async function publishSharedResources(options = {}) {
         // Preserve instructor-edited resource fields and any manually substituted file.
         if (current[0].file_id === asset.fileId) {
           const [records] = await connection.query({ sql: "SELECT stored_name, size FROM files WHERE id = ?", values: [asset.fileId], timeout: 20000 });
-          const legacyName = `library-${hash(asset.file).slice(0, 16)}-${asset.sha256}${path.extname(asset.file)}`;
-          if (records.length && [asset.storedName, legacyName, legacyName.slice(0, 80)].includes(records[0].stored_name)) {
+          const managedPrefix = `library-${hash(asset.file).slice(0, 16)}-`;
+          if (records.length && records[0].stored_name.startsWith(managedPrefix)) {
             await ensureStored(asset);
-            if (records[0].stored_name !== asset.storedName) await connection.query({ sql: "UPDATE files SET stored_name = ? WHERE id = ?", values: [asset.storedName, asset.fileId], timeout: 20000 });
+            if (records[0].stored_name !== asset.storedName || Number(records[0].size) !== asset.content.length) await connection.query({ sql: "UPDATE files SET stored_name = ?, size = ? WHERE id = ?", values: [asset.storedName, asset.content.length, asset.fileId], timeout: 20000 });
           }
         }
         existing++;

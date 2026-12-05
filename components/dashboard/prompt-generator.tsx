@@ -40,7 +40,7 @@ export function PromptGenerator({ task = "" }: { task?: string }) {
       <textarea id={`${id}-result`} readOnly value={prompt} rows={12} className="mt-3 w-full border border-edge bg-white p-3 text-sm" />
       <div className="mt-3 flex flex-wrap gap-3">
         <Button variant="secondary" onClick={async () => {try {await navigator.clipboard.writeText(prompt); setMessage("Copied! Test the prompt, check facts and missing information, then improve one instruction.");} catch {setMessage("Select the prompt text to copy it, or use Download prompt.");}}}><Copy aria-hidden="true" className="size-4" />Copy prompt</Button>
-        <a className={buttonStyles({variant: "outline"})} href={`data:text/plain;charset=utf-8,${encodeURIComponent(prompt)}`} download="sandbox-prompt.txt"><Download aria-hidden="true" className="size-4" />Download prompt</a>
+        <a className={buttonStyles({variant: "outline"})} href={`data:text/plain;charset=utf-8,${encodeURIComponent(prompt)}`} download="evobrand-ai-prompt.txt"><Download aria-hidden="true" className="size-4" />Download prompt</a>
       </div>
     </div>}
     <p role="status" className="mt-3 text-sm text-cyan-deep">{message}</p>

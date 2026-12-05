@@ -9,7 +9,7 @@ export function inquiryNotification(inquiry: PlanInquiry, siteUrl: string) {
   return {
     to: INQUIRY_NOTIFICATION_EMAIL,
     replyTo: inquiry.email,
-    subject: "New team or program inquiry — The AI Executive Sandbox",
+    subject: "New team or program inquiry — EVOBRAND AI",
     text: [
       "A prospective customer submitted the public inquiry form.",
       "",

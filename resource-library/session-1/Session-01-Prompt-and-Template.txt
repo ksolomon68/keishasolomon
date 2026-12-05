@@ -1,5 +1,5 @@
 Session 1: Readiness audit and personal AI assistant
-THE AI EXECUTIVE SANDBOX — EVOBRAND Concepts
+EVOBRAND AI — EVOBRAND Concepts
 
 PURPOSE
 Choose one recurring task, compare a basic prompt with a structured prompt, then turn the better version into reusable assistant instructions.

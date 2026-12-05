@@ -1,11 +1,11 @@
 /**
  * Single source of truth for cohort content.
- * Sourced from "Executive AI Leadership Curriculum" (The AI Executive Sandbox version).
+ * Sourced from "Executive AI Leadership Curriculum" (EVOBRAND AI edition).
  * Edit here and the landing page, dashboard, admin roster and capstone tracker all update.
  */
 
 export const site = {
-  name: "The AI Executive Sandbox",
+  name: "EVOBRAND AI",
   tagline: "Applied Leadership & Innovation",
   headline: "Applied AI for Leadership & Business Innovation",
   url: process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://evobrandai.com",

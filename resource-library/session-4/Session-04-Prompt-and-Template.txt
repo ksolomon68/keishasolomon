@@ -1,5 +1,5 @@
 Session 4: Automation pipeline and recovery plan
-THE AI EXECUTIVE SANDBOX — EVOBRAND Concepts
+EVOBRAND AI — EVOBRAND Concepts
 
 PURPOSE
 Build or simulate one intake-to-routing workflow with a clear human approval boundary and a safe response to failure.

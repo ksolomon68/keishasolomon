@@ -24,7 +24,7 @@ export function ValueMatrix() {
 
         <div className="mt-16 md:hidden">
           <h3 className="font-display text-2xl leading-tight text-navy-900 text-balance">
-            How the Sandbox compares with a typical AI workshop
+            How EVOBRAND AI compares with a typical AI workshop
           </h3>
           <div className="mt-6 space-y-4">
             {valueMatrix.rows.map((row) => (
@@ -36,7 +36,7 @@ export function ValueMatrix() {
                     <dd className="text-muted">{row.passive}</dd>
                   </div>
                   <div className="grid gap-1 bg-navy-900/85 px-4 py-4 text-white">
-                    <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-amber">The Sandbox</dt>
+                    <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-amber">EVOBRAND AI</dt>
                     <dd>{row.sandbox}</dd>
                   </div>
                 </dl>
@@ -48,7 +48,7 @@ export function ValueMatrix() {
         <div className="mt-16 hidden overflow-x-auto md:block">
           <table className="w-full border-collapse text-left">
             <caption className="pb-5 text-left font-display text-2xl text-navy-900">
-              How the Sandbox compares with a typical AI workshop
+              How EVOBRAND AI compares with a typical AI workshop
             </caption>
             <thead>
               <tr className="border-b-2 border-navy-900 text-sm">
@@ -59,7 +59,7 @@ export function ValueMatrix() {
                   Typical AI workshop
                 </th>
                 <th scope="col" className="w-[37.5%] bg-navy-900/85 px-4 py-3 font-semibold text-amber">
-                  The AI Executive Sandbox
+                  EVOBRAND AI
                 </th>
               </tr>
             </thead>

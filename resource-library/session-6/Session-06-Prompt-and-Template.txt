@@ -1,5 +1,5 @@
 Session 6: Prototype brief and usability test
-THE AI EXECUTIVE SANDBOX — EVOBRAND Concepts
+EVOBRAND AI — EVOBRAND Concepts
 
 PURPOSE
 Create one complete interactive path for a specific visitor goal, then improve the first confusing step using observed feedback.

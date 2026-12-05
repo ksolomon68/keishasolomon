@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { instructor, site } from "@/data/cohortData";
 
@@ -6,8 +7,8 @@ export function SiteFooter() {
     <footer data-surface="dark" className="relative z-20 border-t border-white/15 bg-navy-950 text-on-navy shadow-[0_-24px_80px_rgb(0_0_0/0.28)]">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
         <div>
-          <p className="font-display text-2xl text-white">{site.name}</p>
-          <p className="mt-1 text-on-navy">{site.tagline}</p>
+          <Image src="/evobrand-ai-logo.png" alt={site.name} width={949} height={164} className="h-7 w-auto object-contain" />
+          <p className="mt-2 text-on-navy">{site.tagline}</p>
           <p className="mt-5 max-w-sm text-sm leading-relaxed">
             An {site.format.toLowerCase()} led by {instructor.name} of{" "}
             <a

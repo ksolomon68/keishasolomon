@@ -56,9 +56,9 @@ function Seal() {
       <defs>
         <path id="cert-seal-ring" d="M100,100 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0" />
       </defs>
-      <text fill="#f1d38f" fontSize="9.5" fontWeight="600" letterSpacing="1.6" fontFamily="var(--font-mono), monospace">
-        <textPath href="#cert-seal-ring" textLength="366" lengthAdjust="spacing">
-          THE AI EXECUTIVE SANDBOX ✦ EVOBRAND CONCEPTS ✦
+      <text fill="#f1d38f" fontSize="9.5" fontWeight="600" letterSpacing="2.4" fontFamily="var(--font-mono), monospace">
+        <textPath href="#cert-seal-ring" textLength="356" lengthAdjust="spacing">
+          EVOBRAND AI ✦ EVOBRAND CONCEPTS ✦
         </textPath>
       </text>
       <circle cx="100" cy="100" r="42" fill="url(#cert-seal-core)" />

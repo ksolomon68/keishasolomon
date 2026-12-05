@@ -149,7 +149,7 @@ def render_docx(pages, target):
     normal.paragraph_format.space_after = Pt(7)
     for name in ['Title', 'Heading 1', 'Heading 2']:
         doc.styles[name].font.color.rgb = RGBColor.from_string('132A43')
-    section.footer.paragraphs[0].text = 'The AI Executive Sandbox | EVOBRAND Concepts | evobrandai.com'
+    section.footer.paragraphs[0].text = 'EVOBRAND AI | EVOBRAND Concepts | evobrandai.com'
     for i, blocks in enumerate(pages):
         if i: doc.add_page_break()
         for kind, text in blocks:
@@ -174,7 +174,7 @@ def render_pdf(pages, target):
     def footer(canvas, doc):
         canvas.setFont('ResourceSans', 8)
         canvas.setFillColor(colors.HexColor('#405168'))
-        canvas.drawString(45, 26, 'The AI Executive Sandbox | EVOBRAND Concepts | evobrandai.com')
+        canvas.drawString(45, 26, 'EVOBRAND AI | EVOBRAND Concepts | evobrandai.com')
         canvas.drawRightString(567, 26, str(doc.page))
     SimpleDocTemplate(str(target), pagesize=letter, rightMargin=45, leftMargin=45, topMargin=40, bottomMargin=46, title=pages[0][0][1], author='EVOBRAND Concepts').build(story, onFirstPage=footer, onLaterPages=footer)
 
@@ -231,7 +231,7 @@ for session in curriculum['sessions']:
     md = '\n\n'.join((('# ' if kind == 'title' else '## ' if kind == 'h' else '### ' if kind == 'sub' else '') + text) for page in pages for kind, text in page)
     (folder / (base + '.md')).write_text(md + '\n')
     prompt_name = f'Session-{n:02d}-Prompt-and-Template.txt'
-    prompt_text = f'{title}\nTHE AI EXECUTIVE SANDBOX — EVOBRAND Concepts\n\nPURPOSE\n{spec["task"]}\n\nBEFORE YOU PASTE\n{SAFETY}\n\nSTARTER PROMPT\n{spec["prompt"]}\n\nREUSABLE WORKING TEMPLATE\n{starter}\n\nTEST CASES\n' + '\n'.join(f'{i}. {case}' for i, case in enumerate(spec['cases'], 1)) + '\n\nTEST RECORD\nInput / expected output:\nActual output / unsupported claims:\nHuman correction / rule changed:\nTime including preparation, execution, review and correction:\nNext owner and decision:\n\nTRANSFER CHALLENGE\n' + spec['challenge'] + '\n\nSAVE AND REVIEW\nKeep your own copy and follow the workbook submission instructions. Do not include passwords, private records or secret URLs.\n'
+    prompt_text = f'{title}\nEVOBRAND AI — EVOBRAND Concepts\n\nPURPOSE\n{spec["task"]}\n\nBEFORE YOU PASTE\n{SAFETY}\n\nSTARTER PROMPT\n{spec["prompt"]}\n\nREUSABLE WORKING TEMPLATE\n{starter}\n\nTEST CASES\n' + '\n'.join(f'{i}. {case}' for i, case in enumerate(spec['cases'], 1)) + '\n\nTEST RECORD\nInput / expected output:\nActual output / unsupported claims:\nHuman correction / rule changed:\nTime including preparation, execution, review and correction:\nNext owner and decision:\n\nTRANSFER CHALLENGE\n' + spec['challenge'] + '\n\nSAVE AND REVIEW\nKeep your own copy and follow the workbook submission instructions. Do not include passwords, private records or secret URLs.\n'
     (folder / prompt_name).write_text(prompt_text)
     manifest += [dict(session=f's{n}', title=title + ' — workbook', kind='guide', file=f'session-{n}/{base}.pdf', editable_alternative=f'session-{n}/{base}.docx'), dict(session=f's{n}', title=title + ' — prompt and template', kind='prompt_sheet', file=f'session-{n}/{prompt_name}', editable_alternative='')]
 
