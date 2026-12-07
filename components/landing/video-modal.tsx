@@ -22,8 +22,9 @@ export function VideoModal({ isOpen, onClose, videoId }: VideoModalProps) {
     }
   }, [isOpen]);
 
-  function handleClick(e: React.MouseEvent<HTMLDialogElement>) {
-    if (e.target === dialogRef.current) onClose();
+  /** Clicking anywhere outside the video frame (the dimmed area) closes it. */
+  function handleClick(e: React.MouseEvent<HTMLElement>) {
+    if (e.target === e.currentTarget) onClose();
   }
 
   function handleCancel(e: React.SyntheticEvent) {
@@ -39,9 +40,10 @@ export function VideoModal({ isOpen, onClose, videoId }: VideoModalProps) {
       className="video-modal-backdrop"
       aria-label="Intro video"
     >
-      <div className="video-modal-inner">
-        <button onClick={onClose} className="video-modal-close" aria-label="Close video">
-          <X className="size-5" />
+      <div className="video-modal-inner" onClick={handleClick}>
+        <button type="button" onClick={onClose} className="video-modal-close" aria-label="Close video">
+          <X aria-hidden="true" className="size-5" />
+          <span>Close</span>
         </button>
         <div className="video-modal-frame">
           {isOpen && (
