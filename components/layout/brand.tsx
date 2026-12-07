@@ -6,7 +6,7 @@ export function Brand({ className = "" }: { className?: string }) {
   return (
     <Link href="/" className={`group inline-flex items-center ${className}`} aria-label="EVOBRAND AI, home">
       <Image
-        src="/evobrand-ai-logo.png"
+        src="/evobrand-ai-wordmark.png"
         alt="EVOBRAND AI"
         width={1647}
         height={249}
